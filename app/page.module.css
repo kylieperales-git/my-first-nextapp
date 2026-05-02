@@ -1,9 +1,9 @@
 .page {
-  --background: #fafafa;
-  --foreground: #fff;
+  --background: #70a2a9;
+  --foreground: #9ba5e1;
 
-  --text-primary: #000;
-  --text-secondary: #666;
+  --text-primary: #ffffff;
+  --text-secondary: #000000;
 
   --button-primary-hover: #383838;
   --button-secondary-hover: #f2f2f2;
@@ -129,11 +129,11 @@ a.secondary {
   }
 
   .page {
-    --background: #000;
-    --foreground: #000;
+    --background: #7ab7c5;
+    --foreground: #3f6294;
 
-    --text-primary: #ededed;
-    --text-secondary: #999;
+    --text-primary: #855d8b;
+    --text-secondary: #ffffff;
 
     --button-primary-hover: #ccc;
     --button-secondary-hover: #1a1a1a;

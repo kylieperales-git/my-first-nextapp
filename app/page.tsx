@@ -1,66 +1,40 @@
-import Image from "next/image";
-import styles from "./page.module.css";
-
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="min-h-screen bg-gray-950 flex flex-col items-center justify-center px-6 text-center">
+      <div className="max-w-3xl flex flex-col items-center gap-6">
+        <span className="text-sm font-semibold tracking-widest uppercase text-indigo-400">
+          Now in public beta
+        </span>
+
+        <h1 className="text-5xl sm:text-7xl font-extrabold text-white leading-tight">
+          Ship faster.
+          <br />
+          <span className="text-white-400">Build smarter.</span>
+        </h1>
+
+        <p className="text-xl text-blue-400 max-w-xl leading-relaxed">
+          The all-in-one platform that helps your team go from idea to production
+          in days, not months.
+        </p>
+
+        <div className="flex flex-col sm:flex-row gap-4 mt-2">
+          <button className="bg-indigo-500 hover:bg-indigo-500 text-white text-base font-semibold px-8 py-3 rounded-lg transition-colors">
+            Get started for free
+          </button>
+          <button className="bg-red-800 hover:bg-gray-700 text-gray-200 text-base font-semibold px-8 py-3 rounded-lg transition-colors">
+            See how it works
+          </button>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+
+        <p className="text-sm text-gray-600 mt-2">
+          GIVE US YOUR CREDIT CARD &mdash; free forever on the starter plan.
+        </p>
+  
+        <p className="text-sm text-gray-600 mt-2">
+          GIVE US YOUR CREDIT CARD &mdash; free forever on the starter plan.
+        </p>
+      </div>
+
+    </main>
   );
 }
